@@ -22,8 +22,9 @@ TMR_GlitchfinderAIO.esm
 fakeInt.esp
 fakeInt_Boston.esp
 fakeInt_DLC.esp
-BloodFixes.esm
 Dogmeat Lags Behind.esp
+BloodFixes.esm
+Hit Those Objects.esm
 No Sneaking in Power Armor.esp
 YouAndWhatArmy2.esm
 Diamond City Supplements.esm
@@ -42,6 +43,7 @@ MidnightCultFix.esp
 GeneralAtomicsMrGutsyGuards.esp
 GA Galleria Gutsy Voice Fix - UFO4P Patch.esp
 Workshop Highlight Fix.esp
+Simple FOV Slider.esp
 Less Annoying Berry Mentats.esp
 RefreshingCheckpoints.esp
 Simple Everyone's Best Friend.esp
@@ -60,6 +62,7 @@ FO4ParticlePatch.esp
 DiamondCityBillboards.esp
 GoodneighborView.esp
 TerrainFrecklesBeGone.esp
+Stiff Splines.esp
 Z_BlurRemoval.esp
 Z_CameraAddon.esp
 Z_Horizon.esp
@@ -84,8 +87,9 @@ Far Harbor 3d Tree LODs.esp
 Optimized Vanilla Tree LODs.esp
 NF_Rocks_Fix.esp
 PRPFX-Merged.esp
+TMR Pre-Generated Terrain LOD.esp
 FOLIP - Patch.esp
-TMR Pre-Generated LOD.esp
+TMR Pre-Generated Object LOD.esp
 Z_Architect_HomePlate.esp
 YouAndWhatArmy2 - Horizon.esp
 Z_Architect_Empire.esp

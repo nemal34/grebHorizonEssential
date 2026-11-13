@@ -1,5 +1,5 @@
 # The Midnight Ride Conversion Guide
-*Updated for TMR 2026 Jul 24*
+*Updated for TMR 2026 Oct 18*
 
 ## Horizon
 >Create a separator named Horizon
@@ -19,17 +19,17 @@ RAW INPUT
 Community Fixes Merged
 >Install the [patch](https://www.nexusmods.com/fallout4/mods/69033)
 
-Addictol
->Install [Horizon - FaceGen Data](https://www.nexusmods.com/fallout4/mods/69033)
-
-Flutter Flicker Fixer For Foliage
->Reinstall the mod. In the FOMOD, under PRP Compatibility, choose None.
-
 Previsibines Repair Pack
 >Disable the mod
 
 [Previsibines Repair Pack Lite (PRPFX)](https://www.nexusmods.com/fallout4/mods/64405)
 >Install the main file
+
+Addictol
+>Install [Horizon - FaceGen Data](https://www.nexusmods.com/fallout4/mods/69033)
+
+Flutter Flicker Fixer For Foliage
+>Reinstall the mod. In the FOMOD, under PRP Compatibility, choose None.
 
 ## Base Finish
 If you're only using TMR Base, go to [Horizon Finish](#horizon-finish).
@@ -79,9 +79,6 @@ Who's The General - Minutemen Quest Cleanup
 Who's The General Patch Hub
 >Disable the mod
 
-Legendaries they can use
->Disable the mod
-
 Molotov Cocktail Nerf
 >Disable the mod
 
@@ -97,9 +94,6 @@ You and What Army 2
 
 More Diamond City Bounties
 >Install the [patch](https://www.nexusmods.com/fallout4/mods/69033)
-
-More Diamond City Bounties - Alternative Activation Prompts Patch
->Disable the mod
 
 Legendary Mutation Messages Fix - Cut Content Restored
 >Disable the mod
