@@ -19,6 +19,7 @@ unofficial fallout 4 patch.esp
 REFramework.esm
 community fixes merged.esp
 TMR_GlitchfinderAIO.esm
+Model And Material Fixes.esm
 fakeInt.esp
 fakeInt_Boston.esp
 fakeInt_DLC.esp
@@ -35,9 +36,9 @@ Z_Architect.esm
 Z_Architect_WorldFixes.esp
 Z_Architect_WorldManager.esp
 Z_Architect_WorldManager_DLC.esp
-Wetness Shader Fix.esp
 Fixed Gobo Effects.esp
 Flutter Flicker Fixer For Foliage.esp
+FO4ParticlePatch.esp
 Extended Fake Interior - CC Enclave Remnants Patch.esp
 MidnightCultFix.esp
 GeneralAtomicsMrGutsyGuards.esp
@@ -58,7 +59,6 @@ Z_Architect_TexturePack01.esp
 Gloomy Glass.esp
 Targeted Textures.esp
 Enhanced Vanilla Water.esp
-FO4ParticlePatch.esp
 DiamondCityBillboards.esp
 GoodneighborView.esp
 TerrainFrecklesBeGone.esp
@@ -76,6 +76,10 @@ Z_Architect_Extras.esp
 Z_Architect_CaravanRobots.esp
 Z_Horizon_FaceGen.esp
 Z_Horizon_Patch_CC_NextGen.esp
+s99_Horizon_ModAPKeywordManager.esp
+Z_Horizon_CCmodpack_Tesla Cannon Patch.esp
+HorizonAddon_GrimLost.esp
+CC_MakeshiftWeapons_Horizon.esp
 IntegratedAddons - Horizon.esp
 CommunityFixesMerged - Horizon.esp
 WhoIsTheGeneral - Horizon.esp

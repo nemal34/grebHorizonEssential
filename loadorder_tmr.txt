@@ -19,6 +19,7 @@ unofficial fallout 4 patch.esp
 REFramework.esm
 community fixes merged.esp
 TMR_GlitchfinderAIO.esm
+Model And Material Fixes.esm
 fakeInt.esp
 fakeInt_Boston.esp
 fakeInt_DLC.esp
@@ -33,9 +34,9 @@ Enhanced Vanilla Water.esm
 ppf.esm
 FOLIP - Master.esm
 RAW INPUT.esp
-Wetness Shader Fix.esp
 Fixed Gobo Effects.esp
 Flutter Flicker Fixer For Foliage.esp
+FO4ParticlePatch.esp
 Extended Fake Interior - CC Enclave Remnants Patch.esp
 MidnightCultFix.esp
 GeneralAtomicsMrGutsyGuards.esp
@@ -61,7 +62,6 @@ Legendary Mutation Messages Fix.esp
 Lightweight Lighting.esp
 Gloomy Glass.esp
 Targeted Textures.esp
-FO4ParticlePatch.esp
 DiamondCityBillboards.esp
 GoodneighborView.esp
 TerrainFrecklesBeGone.esp
